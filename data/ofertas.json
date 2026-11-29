@@ -1,7 +1,159 @@
 {
-  "ultima_actualizacion": "2026-11-27 17:20 UTC",
-  "total": 31,
+  "ultima_actualizacion": "2026-11-29 16:06 UTC",
+  "total": 37,
   "ofertas": [
+    {
+      "id": "a17f649929f8",
+      "titulo": "Delineante Civil 3D",
+      "empresa": "Iddtek",
+      "ubicacion": "Zamudio",
+      "salario": "No especificado",
+      "fuente": "Indeed",
+      "fecha": "2026-11-29",
+      "url": "https://es.indeed.com/viewjob?jk=5a67fdf5e7baeeac&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+      "etiquetas": [
+        "AutoCAD",
+        "Revit / BIM",
+        "Estructuras"
+      ]
+    },
+    {
+      "id": "e5d8325b195b",
+      "titulo": "DELINEANTE/A INDUSTRIAL MUNGIA",
+      "empresa": "adecco",
+      "ubicacion": "Mungia",
+      "salario": "No especificado",
+      "fuente": "Adecco",
+      "fecha": "2026-11-29",
+      "url": "https://www.adecco.com/es-es/ofertas-trabajo/delineante-a-industrial-mungia-mungia-vizcaya/900c88811387d9de8ee6111d67d31e1f?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+      "etiquetas": [
+        "AutoCAD",
+        "Inventor",
+        "Calderería",
+        "Chapa / Mecánica"
+      ]
+    },
+    {
+      "id": "aaede176658a",
+      "titulo": "Delineante Of 2ª  (H/M)",
+      "empresa": "ANANDA GESTION ETT",
+      "ubicacion": "Vizcaya",
+      "salario": "No especificado",
+      "fuente": "Infoempleo",
+      "fecha": "2026-11-29",
+      "url": "https://www.infoempleo.com/ofertasdetrabajo/delineante-of-2-hm/galdakaogaldacano/3086895/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+      "etiquetas": [
+        "AutoCAD"
+      ]
+    },
+    {
+      "id": "0ab1b7522afe",
+      "titulo": "Delineante Proyectista de Obra Civil",
+      "empresa": "Jobleads",
+      "ubicacion": "País Vasco",
+      "salario": "No especificado",
+      "fuente": "Jooble",
+      "fecha": "2026-11-29",
+      "url": "https://es.jooble.org/rjdp/3109491481712092318?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+      "etiquetas": []
+    },
+    {
+      "id": "c5af54490db6",
+      "titulo": "Delineante/Diseñador Civil TEKLA",
+      "empresa": "RDT",
+      "ubicacion": "Gran Bilbao",
+      "salario": "No especificado",
+      "fuente": "Trabajo.org",
+      "fecha": "2026-11-29",
+      "url": "https://es.trabajo.org/oferta-5355-3ec1b76e7472ad52ff014e6d0f591fa2?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+      "etiquetas": [
+        "AutoCAD",
+        "Tekla",
+        "Estructuras"
+      ]
+    },
+    {
+      "id": "a4e0a9199965",
+      "titulo": "Delineante Eléctrico (Vizcaya)",
+      "empresa": "Jobtome",
+      "ubicacion": "País Vasco",
+      "salario": "No especificado",
+      "fuente": "Jobijoba",
+      "fecha": "2026-11-29",
+      "url": "https://www.jobijoba.es/oferta-empleo/69/2bb30bd93b0b33be324c313f07576099?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+      "etiquetas": [
+        "AutoCAD",
+        "EPLAN"
+      ]
+    },
+    {
+      "id": "c4140abcb86f",
+      "titulo": "Ingeniero Delineante Proyectista - SENIOR - SOLIDEDGE - Catia - Maquinaria - BIO",
+      "empresa": "Jobleads",
+      "ubicacion": "Bilbao",
+      "salario": "No especificado",
+      "fuente": "Jooble",
+      "fecha": "2026-11-29",
+      "url": "https://es.jooble.org/jdp/611564021504891258?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+      "etiquetas": [
+        "AutoCAD",
+        "Solid Edge",
+        "Chapa / Mecánica"
+      ]
+    },
+    {
+      "id": "27ae5558f4a9",
+      "titulo": "Delineante Proyectista Senior - SolidEdge & CATIA",
+      "empresa": "Jobleads",
+      "ubicacion": "Bilbao",
+      "salario": "No especificado",
+      "fuente": "Jooble",
+      "fecha": "2026-11-29",
+      "url": "https://es.jooble.org/jdp/-2873338705650975046?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+      "etiquetas": [
+        "Solid Edge"
+      ]
+    },
+    {
+      "id": "fd9b4a87b284",
+      "titulo": "Aparejador/Delineante para estudios de presupuestos (Erandio)",
+      "empresa": "QUERO GESTION SOCIEDAD LIMITADA.",
+      "ubicacion": "Altzaga",
+      "salario": "No especificado",
+      "fuente": "Jobijoba",
+      "fecha": "2026-11-29",
+      "url": "https://www.jobijoba.es/oferta-empleo/69/ee7ec030bde64b0ed26993bd3988e599?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+      "etiquetas": []
+    },
+    {
+      "id": "f5f2c4afb983",
+      "titulo": "DELINEANTE/PROYECTISTA DE CONTROL Y PROTECCIÓN DE SUBESTACIONES ELÉCTRICAS AT Y MT",
+      "empresa": "Accenture España",
+      "ubicacion": "Bilbao (y otra más)",
+      "salario": "No especificado",
+      "fuente": "Talent.com",
+      "fecha": "2026-11-29",
+      "url": "https://es.talent.com/view?id=643883990739856167&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+      "etiquetas": [
+        "AutoCAD",
+        "EPLAN"
+      ]
+    },
+    {
+      "id": "2ff18f1c624f",
+      "titulo": "Delineante mecánico",
+      "empresa": "Claire Joster",
+      "ubicacion": "Bilbao (y otra más)",
+      "salario": "No especificado",
+      "fuente": "Talent.com",
+      "fecha": "2026-11-29",
+      "url": "https://es.talent.com/view?id=646532363239102784&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+      "etiquetas": [
+        "AutoCAD",
+        "SolidWorks",
+        "Chapa / Mecánica"
+      ]
+    },
     {
       "id": "a4b9789b6812",
       "titulo": "Delineante (Ortuella)",
@@ -27,37 +179,6 @@
       "etiquetas": [
         "AutoCAD",
         "Estructuras"
-      ]
-    },
-    {
-      "id": "a17f649929f8",
-      "titulo": "Delineante Civil 3D",
-      "empresa": "Iddtek",
-      "ubicacion": "Zamudio",
-      "salario": "No especificado",
-      "fuente": "Indeed",
-      "fecha": "2026-11-27",
-      "url": "https://es.indeed.com/viewjob?jk=5a67fdf5e7baeeac&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
-      "etiquetas": [
-        "AutoCAD",
-        "Revit / BIM",
-        "Estructuras"
-      ]
-    },
-    {
-      "id": "e5d8325b195b",
-      "titulo": "DELINEANTE/A INDUSTRIAL MUNGIA",
-      "empresa": "Adecco",
-      "ubicacion": "Mungia (y otra más)",
-      "salario": "No especificado",
-      "fuente": "Talent.com",
-      "fecha": "2026-11-27",
-      "url": "https://es.talent.com/view?id=642678684914550193&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
-      "etiquetas": [
-        "AutoCAD",
-        "Inventor",
-        "Calderería",
-        "Chapa / Mecánica"
       ]
     },
     {
@@ -154,19 +275,6 @@
       ]
     },
     {
-      "id": "aaede176658a",
-      "titulo": "Delineante Of 2ª  (H/M)",
-      "empresa": "ANANDA GESTION ETT",
-      "ubicacion": "Vizcaya",
-      "salario": "No especificado",
-      "fuente": "Infoempleo",
-      "fecha": "2026-11-27",
-      "url": "https://www.infoempleo.com/ofertasdetrabajo/delineante-of-2-hm/galdakaogaldacano/3086895/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
-      "etiquetas": [
-        "AutoCAD"
-      ]
-    },
-    {
       "id": "155376c135f8",
       "titulo": "Delineante/A De Ingeniería De Subestaciones (Protección Y Control)",
       "empresa": "Ingeteam",
@@ -178,32 +286,6 @@
       "etiquetas": [
         "AutoCAD",
         "EPLAN"
-      ]
-    },
-    {
-      "id": "0ab1b7522afe",
-      "titulo": "Delineante Proyectista de Obra Civil",
-      "empresa": "Jobleads",
-      "ubicacion": "País Vasco",
-      "salario": "No especificado",
-      "fuente": "Jooble",
-      "fecha": "2026-11-27",
-      "url": "https://es.jooble.org/rjdp/3109491481712092318?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
-      "etiquetas": []
-    },
-    {
-      "id": "c5af54490db6",
-      "titulo": "Delineante/Diseñador Civil TEKLA",
-      "empresa": "RDT",
-      "ubicacion": "Gran Bilbao",
-      "salario": "No especificado",
-      "fuente": "Trabajo.org",
-      "fecha": "2026-11-27",
-      "url": "https://es.trabajo.org/oferta-5355-3ec1b76e7472ad52ff014e6d0f591fa2?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
-      "etiquetas": [
-        "AutoCAD",
-        "Tekla",
-        "Estructuras"
       ]
     },
     {
