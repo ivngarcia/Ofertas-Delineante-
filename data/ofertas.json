@@ -1,6 +1,6 @@
 {
-  "ultima_actualizacion": "2026-11-29 16:06 UTC",
-  "total": 37,
+  "ultima_actualizacion": "2026-12-02 04:09 UTC",
+  "total": 40,
   "ofertas": [
     {
       "id": "a17f649929f8",
@@ -9,7 +9,7 @@
       "ubicacion": "Zamudio",
       "salario": "No especificado",
       "fuente": "Indeed",
-      "fecha": "2026-11-29",
+      "fecha": "2026-12-02",
       "url": "https://es.indeed.com/viewjob?jk=5a67fdf5e7baeeac&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
       "etiquetas": [
         "AutoCAD",
@@ -20,12 +20,12 @@
     {
       "id": "e5d8325b195b",
       "titulo": "DELINEANTE/A INDUSTRIAL MUNGIA",
-      "empresa": "adecco",
-      "ubicacion": "Mungia",
+      "empresa": "Adecco",
+      "ubicacion": "Mungia (y otra más)",
       "salario": "No especificado",
-      "fuente": "Adecco",
-      "fecha": "2026-11-29",
-      "url": "https://www.adecco.com/es-es/ofertas-trabajo/delineante-a-industrial-mungia-mungia-vizcaya/900c88811387d9de8ee6111d67d31e1f?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+      "fuente": "Talent.com",
+      "fecha": "2026-12-02",
+      "url": "https://es.talent.com/view?id=642678684914550193&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
       "etiquetas": [
         "AutoCAD",
         "Inventor",
@@ -40,7 +40,7 @@
       "ubicacion": "Vizcaya",
       "salario": "No especificado",
       "fuente": "Infoempleo",
-      "fecha": "2026-11-29",
+      "fecha": "2026-12-02",
       "url": "https://www.infoempleo.com/ofertasdetrabajo/delineante-of-2-hm/galdakaogaldacano/3086895/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
       "etiquetas": [
         "AutoCAD"
@@ -53,7 +53,7 @@
       "ubicacion": "País Vasco",
       "salario": "No especificado",
       "fuente": "Jooble",
-      "fecha": "2026-11-29",
+      "fecha": "2026-12-02",
       "url": "https://es.jooble.org/rjdp/3109491481712092318?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
       "etiquetas": []
     },
@@ -64,7 +64,7 @@
       "ubicacion": "Gran Bilbao",
       "salario": "No especificado",
       "fuente": "Trabajo.org",
-      "fecha": "2026-11-29",
+      "fecha": "2026-12-02",
       "url": "https://es.trabajo.org/oferta-5355-3ec1b76e7472ad52ff014e6d0f591fa2?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
       "etiquetas": [
         "AutoCAD",
@@ -79,11 +79,148 @@
       "ubicacion": "País Vasco",
       "salario": "No especificado",
       "fuente": "Jobijoba",
-      "fecha": "2026-11-29",
+      "fecha": "2026-12-02",
       "url": "https://www.jobijoba.es/oferta-empleo/69/2bb30bd93b0b33be324c313f07576099?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
       "etiquetas": [
         "AutoCAD",
         "EPLAN"
+      ]
+    },
+    {
+      "id": "27ae5558f4a9",
+      "titulo": "Delineante Proyectista Senior - SolidEdge & CATIA",
+      "empresa": "Jobleads",
+      "ubicacion": "Bilbao",
+      "salario": "No especificado",
+      "fuente": "Jooble",
+      "fecha": "2026-12-02",
+      "url": "https://es.jooble.org/jdp/-2873338705650975046?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+      "etiquetas": [
+        "Solid Edge"
+      ]
+    },
+    {
+      "id": "fd9b4a87b284",
+      "titulo": "Aparejador/Delineante para estudios de presupuestos (Erandio)",
+      "empresa": "QUERO GESTION SOCIEDAD LIMITADA.",
+      "ubicacion": "Altzaga",
+      "salario": "No especificado",
+      "fuente": "Jobijoba",
+      "fecha": "2026-12-02",
+      "url": "https://www.jobijoba.es/oferta-empleo/69/ee7ec030bde64b0ed26993bd3988e599?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+      "etiquetas": []
+    },
+    {
+      "id": "2ff18f1c624f",
+      "titulo": "Delineante mecánico",
+      "empresa": "Claire Joster",
+      "ubicacion": "Bilbao (y otra más)",
+      "salario": "No especificado",
+      "fuente": "Talent.com",
+      "fecha": "2026-12-02",
+      "url": "https://es.talent.com/view?id=646532363239102784&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+      "etiquetas": [
+        "AutoCAD",
+        "SolidWorks",
+        "Chapa / Mecánica"
+      ]
+    },
+    {
+      "id": "57c641a849ed",
+      "titulo": "Proyectista mecánico",
+      "empresa": "Iddtek",
+      "ubicacion": "País Vasco",
+      "salario": "No especificado",
+      "fuente": "Jooble",
+      "fecha": "2026-12-02",
+      "url": "https://es.jooble.org/jdp/-5600334523758020912?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+      "etiquetas": [
+        "Chapa / Mecánica"
+      ]
+    },
+    {
+      "id": "bdd364842c11",
+      "titulo": "Proyectista Mecánico (Plant 3D/Naviswork)",
+      "empresa": "RDT",
+      "ubicacion": "Zamudio",
+      "salario": "No especificado",
+      "fuente": "Empleo - RDT",
+      "fecha": "2026-12-02",
+      "url": "https://careers.rdt.com/jobs/6177056-proyectista-mecanico-plant-3d-naviswork?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+      "etiquetas": [
+        "AutoCAD",
+        "Estructuras",
+        "Tubería",
+        "Chapa / Mecánica"
+      ]
+    },
+    {
+      "id": "4d01a4a974f0",
+      "titulo": "Proyectista Mecánico 3D | Tubos, Soportes & Isométricos",
+      "empresa": "ADYD Group",
+      "ubicacion": "Bilbao",
+      "salario": "No especificado",
+      "fuente": "Jooble",
+      "fecha": "2026-12-02",
+      "url": "https://es.jooble.org/jdp/-5741044929514681708?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+      "etiquetas": [
+        "AutoCAD",
+        "Tubería",
+        "Chapa / Mecánica"
+      ]
+    },
+    {
+      "id": "8868ef151fa5",
+      "titulo": "Proyectista Mecánico 3D De Plantas | Navisworks/Plant 3D",
+      "empresa": "Rdt",
+      "ubicacion": "Álava",
+      "salario": "No especificado",
+      "fuente": "Buscojobs",
+      "fecha": "2026-12-02",
+      "url": "https://www.buscojobs.com.es/proyectista-mecanico-3-d-de-plantas-navisworks-plant-3-d-en-alava-ID-382156940?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+      "etiquetas": [
+        "AutoCAD",
+        "Tubería",
+        "Chapa / Mecánica"
+      ]
+    },
+    {
+      "id": "2118bdf045dc",
+      "titulo": "Un/A Delineante - Sector Metal",
+      "empresa": "GRUPOMPLEO EMPRESA DE TRABAJO TEMPORAL S.L.",
+      "ubicacion": "Vizcaya",
+      "salario": "13,01 € por hora",
+      "fuente": "Grupompleo",
+      "fecha": "2026-12-02",
+      "url": "https://www.grupompleo.com/oferta-de-empleo/un-a-delineante-sector-metal-vizcaya-bizkaia-galdakao-E18347/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+      "etiquetas": []
+    },
+    {
+      "id": "295b4a5a0a7f",
+      "titulo": "Proyectista Mecánico - Estructuras y Cableado en Vehículos",
+      "empresa": "Jobleads",
+      "ubicacion": "San Vicente de Barakaldo",
+      "salario": "No especificado",
+      "fuente": "Jooble",
+      "fecha": "2026-12-02",
+      "url": "https://es.jooble.org/jdp/6358477537010288005?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+      "etiquetas": [
+        "Estructuras",
+        "Chapa / Mecánica"
+      ]
+    },
+    {
+      "id": "0673ffc7468a",
+      "titulo": "Ingeniero/a de Diseño Mecánico",
+      "empresa": "Michael Page",
+      "ubicacion": "País Vasco",
+      "salario": "De 31,5 mil € a 38,5 mil € al año",
+      "fuente": "Jooble",
+      "fecha": "2026-12-02",
+      "url": "https://es.jooble.org/jdp/2932116571795471494?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+      "etiquetas": [
+        "SolidWorks",
+        "Chapa / Mecánica"
       ]
     },
     {
@@ -102,30 +239,6 @@
       ]
     },
     {
-      "id": "27ae5558f4a9",
-      "titulo": "Delineante Proyectista Senior - SolidEdge & CATIA",
-      "empresa": "Jobleads",
-      "ubicacion": "Bilbao",
-      "salario": "No especificado",
-      "fuente": "Jooble",
-      "fecha": "2026-11-29",
-      "url": "https://es.jooble.org/jdp/-2873338705650975046?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
-      "etiquetas": [
-        "Solid Edge"
-      ]
-    },
-    {
-      "id": "fd9b4a87b284",
-      "titulo": "Aparejador/Delineante para estudios de presupuestos (Erandio)",
-      "empresa": "QUERO GESTION SOCIEDAD LIMITADA.",
-      "ubicacion": "Altzaga",
-      "salario": "No especificado",
-      "fuente": "Jobijoba",
-      "fecha": "2026-11-29",
-      "url": "https://www.jobijoba.es/oferta-empleo/69/ee7ec030bde64b0ed26993bd3988e599?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
-      "etiquetas": []
-    },
-    {
       "id": "f5f2c4afb983",
       "titulo": "DELINEANTE/PROYECTISTA DE CONTROL Y PROTECCIÓN DE SUBESTACIONES ELÉCTRICAS AT Y MT",
       "empresa": "Accenture España",
@@ -137,21 +250,6 @@
       "etiquetas": [
         "AutoCAD",
         "EPLAN"
-      ]
-    },
-    {
-      "id": "2ff18f1c624f",
-      "titulo": "Delineante mecánico",
-      "empresa": "Claire Joster",
-      "ubicacion": "Bilbao (y otra más)",
-      "salario": "No especificado",
-      "fuente": "Talent.com",
-      "fecha": "2026-11-29",
-      "url": "https://es.talent.com/view?id=646532363239102784&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
-      "etiquetas": [
-        "AutoCAD",
-        "SolidWorks",
-        "Chapa / Mecánica"
       ]
     },
     {
@@ -197,53 +295,6 @@
       ]
     },
     {
-      "id": "57c641a849ed",
-      "titulo": "Proyectista Mecánico",
-      "empresa": "Iddtek",
-      "ubicacion": "Basauri",
-      "salario": "No especificado",
-      "fuente": "Trabajo.org",
-      "fecha": "2026-11-27",
-      "url": "https://es.trabajo.org/oferta-5647-953e9e993a78f3bdd297a716155cba76?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
-      "etiquetas": [
-        "AutoCAD",
-        "Estructuras",
-        "Tubería",
-        "Chapa / Mecánica"
-      ]
-    },
-    {
-      "id": "bdd364842c11",
-      "titulo": "Proyectista Mecánico (Plant 3D/Naviswork)",
-      "empresa": "RDT",
-      "ubicacion": "Zamudio",
-      "salario": "No especificado",
-      "fuente": "Empleo - RDT",
-      "fecha": "2026-11-27",
-      "url": "https://careers.rdt.com/jobs/6177056-proyectista-mecanico-plant-3d-naviswork?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
-      "etiquetas": [
-        "AutoCAD",
-        "Estructuras",
-        "Tubería",
-        "Chapa / Mecánica"
-      ]
-    },
-    {
-      "id": "4d01a4a974f0",
-      "titulo": "Proyectista Mecánico 3D | Tubos, Soportes & Isométricos",
-      "empresa": "ADYD Group",
-      "ubicacion": "Bilbao",
-      "salario": "No especificado",
-      "fuente": "Jooble",
-      "fecha": "2026-11-27",
-      "url": "https://es.jooble.org/jdp/-5741044929514681708?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
-      "etiquetas": [
-        "AutoCAD",
-        "Tubería",
-        "Chapa / Mecánica"
-      ]
-    },
-    {
       "id": "a8e3b596aa86",
       "titulo": "PROYECTISTA MECÁNICO",
       "empresa": "ADYD Group",
@@ -255,21 +306,6 @@
       "etiquetas": [
         "AutoCAD",
         "Estructuras",
-        "Tubería",
-        "Chapa / Mecánica"
-      ]
-    },
-    {
-      "id": "8868ef151fa5",
-      "titulo": "Proyectista Mecánico 3D De Plantas | Navisworks/Plant 3D",
-      "empresa": "Rdt",
-      "ubicacion": "Álava",
-      "salario": "No especificado",
-      "fuente": "Buscojobs",
-      "fecha": "2026-11-27",
-      "url": "https://www.buscojobs.com.es/proyectista-mecanico-3-d-de-plantas-navisworks-plant-3-d-en-alava-ID-382156940?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
-      "etiquetas": [
-        "AutoCAD",
         "Tubería",
         "Chapa / Mecánica"
       ]
