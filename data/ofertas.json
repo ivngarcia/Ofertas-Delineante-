@@ -1,20 +1,7 @@
 {
-  "ultima_actualizacion": "2026-12-07 20:37 UTC",
-  "total": 49,
+  "ultima_actualizacion": "2026-12-09 22:12 UTC",
+  "total": 55,
   "ofertas": [
-    {
-      "id": "a4b9789b6812",
-      "titulo": "Delineante (Ortuella)",
-      "empresa": "FVEM - Federación Vizcaína de Empresas del Metal",
-      "ubicacion": "País Vasco",
-      "salario": "No especificado",
-      "fuente": "Jobijoba",
-      "fecha": "2026-12-07",
-      "url": "https://www.jobijoba.es/oferta-empleo/69/79b02be4968d737b9c7e6cfefff4ee66?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
-      "etiquetas": [
-        "AutoCAD"
-      ]
-    },
     {
       "id": "a17f649929f8",
       "titulo": "Delineante Civil 3D",
@@ -22,7 +9,7 @@
       "ubicacion": "Zamudio",
       "salario": "No especificado",
       "fuente": "Indeed",
-      "fecha": "2026-12-07",
+      "fecha": "2026-12-09",
       "url": "https://es.indeed.com/viewjob?jk=5a67fdf5e7baeeac&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
       "etiquetas": [
         "AutoCAD",
@@ -37,7 +24,7 @@
       "ubicacion": "Vizcaya",
       "salario": "No especificado",
       "fuente": "Infoempleo",
-      "fecha": "2026-12-07",
+      "fecha": "2026-12-09",
       "url": "https://www.infoempleo.com/ofertasdetrabajo/delineante-of-2-hm/galdakaogaldacano/3086895/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
       "etiquetas": [
         "AutoCAD"
@@ -50,7 +37,7 @@
       "ubicacion": "Altzaga",
       "salario": "No especificado",
       "fuente": "Jobijoba",
-      "fecha": "2026-12-07",
+      "fecha": "2026-12-09",
       "url": "https://www.jobijoba.es/oferta-empleo/69/ee7ec030bde64b0ed26993bd3988e599?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
       "etiquetas": []
     },
@@ -61,10 +48,134 @@
       "ubicacion": "País Vasco",
       "salario": "No especificado",
       "fuente": "Jooble",
-      "fecha": "2026-12-07",
+      "fecha": "2026-12-09",
       "url": "https://es.jooble.org/jdp/-9079496445167043162?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
       "etiquetas": [
         "Chapa / Mecánica"
+      ]
+    },
+    {
+      "id": "ad5b13bb8791",
+      "titulo": "Delineante Eléctrico (nivel alto AutoCAD)",
+      "empresa": "Applus",
+      "ubicacion": "Bilbao",
+      "salario": "No especificado",
+      "fuente": "Jooble",
+      "fecha": "2026-12-09",
+      "url": "https://es.jooble.org/jdp/2335622051305587480?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+      "etiquetas": [
+        "AutoCAD",
+        "Estructuras"
+      ]
+    },
+    {
+      "id": "f5f2c4afb983",
+      "titulo": "DELINEANTE/PROYECTISTA DE CONTROL Y PROTECCIÓN DE SUBESTACIONES ELÉCTRICAS AT Y MT",
+      "empresa": "Accenture España",
+      "ubicacion": "Bilbao (y otra más)",
+      "salario": "No especificado",
+      "fuente": "Talent.com",
+      "fecha": "2026-12-09",
+      "url": "https://es.talent.com/view?id=643883990739856167&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+      "etiquetas": [
+        "AutoCAD",
+        "EPLAN"
+      ]
+    },
+    {
+      "id": "39f80c8ee63a",
+      "titulo": "Delineante Civil AutoCAD 2D | Proyecto de Larga Duración",
+      "empresa": "Jobleads",
+      "ubicacion": "Bilbao",
+      "salario": "No especificado",
+      "fuente": "Jooble",
+      "fecha": "2026-12-09",
+      "url": "https://es.jooble.org/jdp/-5770366088221038951?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+      "etiquetas": [
+        "AutoCAD"
+      ]
+    },
+    {
+      "id": "2499255c1330",
+      "titulo": "DELINEANTE ELÉCTRICO (EPLAN P8)",
+      "empresa": "INOVE INGENIERIA",
+      "ubicacion": "Ortuella",
+      "salario": "No especificado",
+      "fuente": "Indeed",
+      "fecha": "2026-12-09",
+      "url": "https://es.indeed.com/viewjob?jk=e32717f700d0beeb&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+      "etiquetas": [
+        "AutoCAD",
+        "EPLAN",
+        "Estructuras"
+      ]
+    },
+    {
+      "id": "c126becef629",
+      "titulo": "Delineante Bim/Revit",
+      "empresa": "Jobleads",
+      "ubicacion": "Bilbao",
+      "salario": "No especificado",
+      "fuente": "Jooble",
+      "fecha": "2026-12-09",
+      "url": "https://es.jooble.org/rjdp/-1875456997803203219?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+      "etiquetas": [
+        "Revit / BIM",
+        "Estructuras"
+      ]
+    },
+    {
+      "id": "42da75eaadc7",
+      "titulo": "Delineante BIM",
+      "empresa": "Jobleads",
+      "ubicacion": "Bilbao",
+      "salario": "No especificado",
+      "fuente": "Jooble",
+      "fecha": "2026-12-09",
+      "url": "https://es.jooble.org/jdp/1778914199275503460?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+      "etiquetas": [
+        "Revit / BIM",
+        "Estructuras"
+      ]
+    },
+    {
+      "id": "a5f9aa5b99bd",
+      "titulo": "Delineante",
+      "empresa": "Jobleads",
+      "ubicacion": "Bilbao",
+      "salario": "No especificado",
+      "fuente": "Jooble",
+      "fecha": "2026-12-09",
+      "url": "https://es.jooble.org/jdp/-3340819440114223871?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+      "etiquetas": [
+        "AutoCAD",
+        "Chapa / Mecánica"
+      ]
+    },
+    {
+      "id": "d0d438242fe5",
+      "titulo": "Proyectista de Diseño Mecánico Catia Y/o",
+      "empresa": "Iddtek",
+      "ubicacion": "País Vasco",
+      "salario": "No especificado",
+      "fuente": "Jooble",
+      "fecha": "2026-12-09",
+      "url": "https://es.jooble.org/rjdp/8374505941181954250?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+      "etiquetas": [
+        "Chapa / Mecánica"
+      ]
+    },
+    {
+      "id": "a4b9789b6812",
+      "titulo": "Delineante (Ortuella)",
+      "empresa": "FVEM - Federación Vizcaína de Empresas del Metal",
+      "ubicacion": "País Vasco",
+      "salario": "No especificado",
+      "fuente": "Jobijoba",
+      "fecha": "2026-12-07",
+      "url": "https://www.jobijoba.es/oferta-empleo/69/79b02be4968d737b9c7e6cfefff4ee66?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+      "etiquetas": [
+        "AutoCAD"
       ]
     },
     {
@@ -235,20 +346,6 @@
       "fecha": "2026-12-05",
       "url": "https://www.grupompleo.com/oferta-de-empleo/un-a-delineante-sector-metal-vizcaya-bizkaia-galdakao-E18347/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
       "etiquetas": []
-    },
-    {
-      "id": "ad5b13bb8791",
-      "titulo": "Delineante Eléctrico (nivel alto AutoCAD)",
-      "empresa": "Applus",
-      "ubicacion": "Bilbao",
-      "salario": "No especificado",
-      "fuente": "Jooble",
-      "fecha": "2026-12-05",
-      "url": "https://es.jooble.org/jdp/2335622051305587480?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
-      "etiquetas": [
-        "AutoCAD",
-        "Estructuras"
-      ]
     },
     {
       "id": "f86bbe7b1f35",
@@ -424,20 +521,6 @@
         "AutoCAD",
         "Solid Edge",
         "Chapa / Mecánica"
-      ]
-    },
-    {
-      "id": "f5f2c4afb983",
-      "titulo": "DELINEANTE/PROYECTISTA DE CONTROL Y PROTECCIÓN DE SUBESTACIONES ELÉCTRICAS AT Y MT",
-      "empresa": "Accenture España",
-      "ubicacion": "Bilbao (y otra más)",
-      "salario": "No especificado",
-      "fuente": "Talent.com",
-      "fecha": "2026-11-29",
-      "url": "https://es.talent.com/view?id=643883990739856167&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
-      "etiquetas": [
-        "AutoCAD",
-        "EPLAN"
       ]
     },
     {
