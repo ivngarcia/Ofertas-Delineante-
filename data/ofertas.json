@@ -1,6 +1,6 @@
 {
-  "ultima_actualizacion": "2026-12-17 14:03 UTC",
-  "total": 61,
+  "ultima_actualizacion": "2026-12-19 13:00 UTC",
+  "total": 67,
   "ofertas": [
     {
       "id": "a17f649929f8",
@@ -9,7 +9,7 @@
       "ubicacion": "Zamudio",
       "salario": "No especificado",
       "fuente": "Indeed",
-      "fecha": "2026-12-17",
+      "fecha": "2026-12-19",
       "url": "https://es.indeed.com/viewjob?jk=5a67fdf5e7baeeac&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
       "etiquetas": [
         "AutoCAD",
@@ -24,12 +24,180 @@
       "ubicacion": "Ortuella",
       "salario": "No especificado",
       "fuente": "Indeed",
-      "fecha": "2026-12-17",
+      "fecha": "2026-12-19",
       "url": "https://es.indeed.com/viewjob?jk=e32717f700d0beeb&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
       "etiquetas": [
         "AutoCAD",
         "EPLAN",
         "Estructuras"
+      ]
+    },
+    {
+      "id": "a07248fec744",
+      "titulo": "Delineante / Diseñador de Tuberías (Oficina Técnica · Erandio)",
+      "empresa": "EIA21 - Estudios e Ingeniería Aplicada XXI",
+      "ubicacion": "Bilbao",
+      "salario": "No especificado",
+      "fuente": "LinkedIn",
+      "fecha": "2026-12-19",
+      "url": "https://es.linkedin.com/jobs/view/delineante-dise%C3%B1ador-de-tuber%C3%ADas-oficina-t%C3%A9cnica-%C2%B7-erandio-at-eia21-4460297527?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+      "etiquetas": [
+        "AutoCAD",
+        "Revit / BIM",
+        "Tubería"
+      ]
+    },
+    {
+      "id": "e7a5fd908458",
+      "titulo": "Delineante CAD / AutoCAD - Galdakao",
+      "empresa": "EULEN Flexiplán",
+      "ubicacion": "Galdácano",
+      "salario": "No especificado",
+      "fuente": "Eulen Flexiplan - Grupo Eulen",
+      "fecha": "2026-12-19",
+      "url": "https://empleo-flexiplan.eulen.com/delineante-cad-autocad-galdakao-eZPTAfmrqcL4/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+      "etiquetas": [
+        "AutoCAD",
+        "Chapa / Mecánica"
+      ]
+    },
+    {
+      "id": "aaede176658a",
+      "titulo": "Delineante Of 2ª  (H/M)",
+      "empresa": "ANANDA GESTION ETT",
+      "ubicacion": "Vizcaya",
+      "salario": "No especificado",
+      "fuente": "Infoempleo",
+      "fecha": "2026-12-19",
+      "url": "https://www.infoempleo.com/ofertasdetrabajo/delineante-of-2-hm/galdakaogaldacano/3086895/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+      "etiquetas": [
+        "AutoCAD"
+      ]
+    },
+    {
+      "id": "f5f2c4afb983",
+      "titulo": "DELINEANTE/PROYECTISTA DE CONTROL Y PROTECCIÓN DE SUBESTACIONES ELÉCTRICAS AT Y MT",
+      "empresa": "Accenture España",
+      "ubicacion": "Bilbao",
+      "salario": "No especificado",
+      "fuente": "Jooble",
+      "fecha": "2026-12-19",
+      "url": "https://es.jooble.org/jdp/1805674720004852693?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+      "etiquetas": [
+        "AutoCAD",
+        "EPLAN"
+      ]
+    },
+    {
+      "id": "57c641a849ed",
+      "titulo": "Proyectista mecánico",
+      "empresa": "Iddtek",
+      "ubicacion": "País Vasco",
+      "salario": "No especificado",
+      "fuente": "Jooble",
+      "fecha": "2026-12-19",
+      "url": "https://es.jooble.org/jdp/-9079496445167043162?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+      "etiquetas": [
+        "Chapa / Mecánica"
+      ]
+    },
+    {
+      "id": "a5f9aa5b99bd",
+      "titulo": "Delineante",
+      "empresa": "Jobleads",
+      "ubicacion": "Bilbao",
+      "salario": "No especificado",
+      "fuente": "Jooble",
+      "fecha": "2026-12-19",
+      "url": "https://es.jooble.org/jdp/-3340819440114223871?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+      "etiquetas": [
+        "AutoCAD",
+        "Chapa / Mecánica"
+      ]
+    },
+    {
+      "id": "dbc8d48d73db",
+      "titulo": "Técnico, Técnica Delineante ventilacion y climatizacion",
+      "empresa": "Cliente Randstad",
+      "ubicacion": "Loiu",
+      "salario": "24 mil € al año",
+      "fuente": "Randstad",
+      "fecha": "2026-12-19",
+      "url": "https://www.randstad.es/candidatos/ofertas-empleo/oferta/tecnico-tecnica-delineante-ventilacion-y-climatizacion-3032388/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+      "etiquetas": []
+    },
+    {
+      "id": "89ebd0ec379e",
+      "titulo": "Delineante Autocad en Ingenieria Civil - Bizkaia",
+      "empresa": "RDT",
+      "ubicacion": "Zamudio",
+      "salario": "De 2,3 mil € a 2,9 mil € al mes",
+      "fuente": "Jobstore",
+      "fecha": "2026-12-19",
+      "url": "https://www.jobstore.com/es/job/l32040432/delineante-autocad-en-ingenieria-civil-bizkaia-job?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+      "etiquetas": [
+        "AutoCAD",
+        "Estructuras"
+      ]
+    },
+    {
+      "id": "e55315ceaac7",
+      "titulo": "Técnico/a delineante industrial en Sopelana (Bizkaia)",
+      "empresa": "confidential",
+      "ubicacion": "Ugeraga",
+      "salario": "No especificado",
+      "fuente": "Workeo",
+      "fecha": "2026-12-19",
+      "url": "https://workeo.es/oferta/tecnico-a-delineante-industrial-en-sopelana-bizkaia/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+      "etiquetas": [
+        "AutoCAD",
+        "Estructuras",
+        "Chapa / Mecánica"
+      ]
+    },
+    {
+      "id": "d361a40c6e71",
+      "titulo": "Diseñador/a Mecánico/a, Bizkaia",
+      "empresa": "HAYS",
+      "ubicacion": "País Vasco",
+      "salario": "No especificado",
+      "fuente": "Jooble",
+      "fecha": "2026-12-19",
+      "url": "https://es.jooble.org/jdp/-4415639009436321337?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+      "etiquetas": [
+        "AutoCAD",
+        "Siemens NX",
+        "Chapa / Mecánica"
+      ]
+    },
+    {
+      "id": "bd643d22e5ad",
+      "titulo": "Diseñador Mecánico especializado en Producto Industrial",
+      "empresa": "DINABI Industria y Desarrollo",
+      "ubicacion": "Vizcaya",
+      "salario": "No especificado",
+      "fuente": "Indeed",
+      "fecha": "2026-12-19",
+      "url": "https://es.indeed.com/viewjob?jk=aaf6f0713852fc98&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+      "etiquetas": [
+        "AutoCAD",
+        "SolidWorks",
+        "Chapa / Mecánica"
+      ]
+    },
+    {
+      "id": "58392ae07ca0",
+      "titulo": "DISEÑADOR/A MECANICO MAQUINA ELECTRICA AERONAUTICA",
+      "empresa": "Ingeteam",
+      "ubicacion": "País Vasco",
+      "salario": "No especificado",
+      "fuente": "Jooble",
+      "fecha": "2026-12-19",
+      "url": "https://es.jooble.org/jdp/-3670077504046026231?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+      "etiquetas": [
+        "AutoCAD",
+        "Estructuras",
+        "Chapa / Mecánica"
       ]
     },
     {
@@ -93,35 +261,6 @@
       ]
     },
     {
-      "id": "a07248fec744",
-      "titulo": "Delineante / Diseñador de Tuberías (Oficina Técnica · Erandio)",
-      "empresa": "EIA21 - Estudios e Ingeniería Aplicada XXI",
-      "ubicacion": "Bilbao",
-      "salario": "No especificado",
-      "fuente": "LinkedIn",
-      "fecha": "2026-12-17",
-      "url": "https://es.linkedin.com/jobs/view/delineante-dise%C3%B1ador-de-tuber%C3%ADas-oficina-t%C3%A9cnica-%C2%B7-erandio-at-eia21-4460297527?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
-      "etiquetas": [
-        "AutoCAD",
-        "Revit / BIM",
-        "Tubería"
-      ]
-    },
-    {
-      "id": "e7a5fd908458",
-      "titulo": "Delineante CAD / AutoCAD - Galdakao",
-      "empresa": "EULEN Flexiplán",
-      "ubicacion": "Galdácano",
-      "salario": "No especificado",
-      "fuente": "Eulen Flexiplan - Grupo Eulen",
-      "fecha": "2026-12-17",
-      "url": "https://empleo-flexiplan.eulen.com/delineante-cad-autocad-galdakao-eZPTAfmrqcL4/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
-      "etiquetas": [
-        "AutoCAD",
-        "Chapa / Mecánica"
-      ]
-    },
-    {
       "id": "371a3e2f02d2",
       "titulo": "Delineante / Diseñador De Tuberías (Oficina Técnica · Erandio)",
       "empresa": "Eia21",
@@ -150,19 +289,6 @@
       ]
     },
     {
-      "id": "aaede176658a",
-      "titulo": "Delineante Of 2ª  (H/M)",
-      "empresa": "ANANDA GESTION ETT",
-      "ubicacion": "Vizcaya",
-      "salario": "No especificado",
-      "fuente": "Infoempleo",
-      "fecha": "2026-12-17",
-      "url": "https://www.infoempleo.com/ofertasdetrabajo/delineante-of-2-hm/galdakaogaldacano/3086895/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
-      "etiquetas": [
-        "AutoCAD"
-      ]
-    },
-    {
       "id": "4c0ec51b113e",
       "titulo": "Delineante viviendas (H/M) Bilbao",
       "empresa": "ANANDA GESTION ETT",
@@ -173,33 +299,6 @@
       "url": "https://www.infoempleo.com/ofertasdetrabajo/delineante-viviendas-hm-bilbao/bilbao/3180133/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
       "etiquetas": [
         "EPLAN"
-      ]
-    },
-    {
-      "id": "f5f2c4afb983",
-      "titulo": "DELINEANTE/PROYECTISTA DE CONTROL Y PROTECCIÓN DE SUBESTACIONES ELÉCTRICAS AT Y MT",
-      "empresa": "Accenture España",
-      "ubicacion": "Bilbao (y otra más)",
-      "salario": "No especificado",
-      "fuente": "Talent.com",
-      "fecha": "2026-12-16",
-      "url": "https://es.talent.com/view?id=643883990739856167&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
-      "etiquetas": [
-        "AutoCAD",
-        "EPLAN"
-      ]
-    },
-    {
-      "id": "57c641a849ed",
-      "titulo": "Proyectista mecánico",
-      "empresa": "Iddtek",
-      "ubicacion": "País Vasco",
-      "salario": "No especificado",
-      "fuente": "Jooble",
-      "fecha": "2026-12-16",
-      "url": "https://es.jooble.org/jdp/-9079496445167043162?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
-      "etiquetas": [
-        "Chapa / Mecánica"
       ]
     },
     {
@@ -238,20 +337,6 @@
       "etiquetas": [
         "AutoCAD",
         "Estructuras"
-      ]
-    },
-    {
-      "id": "a5f9aa5b99bd",
-      "titulo": "Delineante",
-      "empresa": "Jobleads",
-      "ubicacion": "Bilbao",
-      "salario": "No especificado",
-      "fuente": "Jooble",
-      "fecha": "2026-12-13",
-      "url": "https://es.jooble.org/jdp/-3340819440114223871?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
-      "etiquetas": [
-        "AutoCAD",
-        "Chapa / Mecánica"
       ]
     },
     {
